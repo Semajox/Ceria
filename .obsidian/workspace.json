@@ -1,0 +1,214 @@
+{
+  "main": {
+    "id": "390480fb1197ac8b",
+    "type": "split",
+    "children": [
+      {
+        "id": "eb5775a4fecb155e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c681d090da57d7ae",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nueva pestaña"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "883e665f879b7786",
+    "type": "split",
+    "children": [
+      {
+        "id": "67e756a574c1e985",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "654bb601b3e1f21f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "e8c1ab9a51671d38",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "d478d76b63fabc74",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 243.5
+  },
+  "right": {
+    "id": "655cb18baf24e59d",
+    "type": "split",
+    "children": [
+      {
+        "id": "0fa5cbe9e4779693",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "071a539791a28bac",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "19eea1e0eaebc279",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "53c5aa1e639d180c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "9d70872990b3a60e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          },
+          {
+            "id": "6713f3e4f9a54c85",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false,
+      "calendarium:Open Calendarium": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "c681d090da57d7ae",
+  "lastOpenFiles": [
+    "2025-11-06.md",
+    "Sin título.canvas",
+    "Organizaciones/El Consorcio.md",
+    "Partidas/El Resurgir del Leviatán.md",
+    "Personajes/Guznak - El Astuto.md",
+    "Bienvenido al Mundo de Ceria.md",
+    "Historias/La Guerra de los Esclavos.md",
+    "Partidas",
+    "Paises/Hesperia.md",
+    "Conocimientos/El Vyramatra - El árbol de la existencia..md",
+    "Continentes/Luceria.md",
+    "Organizaciones/El Imperio del Sol.md",
+    "Conocimientos/Hacedores y Devoradores.md",
+    "Conocimientos/Los Hacedores.md",
+    "Conocimientos/Razas Antiguas/Los Velari.md",
+    "Conocimientos/Razas Antiguas",
+    "Personajes/Pontifex - Iluminado Padre.md",
+    "Historias",
+    "Imagenes/papa-img.webp",
+    "Imagenes/guznak-img.jpeg",
+    "Imagenes",
+    "Organizaciones/La Alianza del Mar.md",
+    "Organizaciones/El Consorcio/Sin nombre",
+    "Organizaciones/La Iglesia de la Luz.md",
+    "Organizaciones/El Consorcio",
+    "Personajes",
+    "Organizaciones/La Iglesia",
+    "Conocimientos/Razas Antiguas/Los Eternos.md",
+    "Conocimientos",
+    "Sin título.md",
+    "2025-11-02.md",
+    "Sin título.base",
+    "Sin título 1.canvas",
+    "Sin título 1.md"
+  ]
+}
