@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "eb5775a4fecb155e",
+        "id": "25faa7732459ccb7",
         "type": "tabs",
         "children": [
           {
-            "id": "c681d090da57d7ae",
+            "id": "4f4a1ab7310ddb75",
             "type": "leaf",
             "state": {
               "type": "split-diff-view",
@@ -178,17 +178,17 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "c681d090da57d7ae",
+  "active": "4f4a1ab7310ddb75",
   "lastOpenFiles": [
+    "Paises/Hesperia.md",
+    "Partidas/El Resurgir del Leviatán.md",
     "2025-11-06.md",
     "Sin título.canvas",
     "Organizaciones/El Consorcio.md",
-    "Partidas/El Resurgir del Leviatán.md",
     "Personajes/Guznak - El Astuto.md",
     "Bienvenido al Mundo de Ceria.md",
     "Historias/La Guerra de los Esclavos.md",
     "Partidas",
-    "Paises/Hesperia.md",
     "Conocimientos/El Vyramatra - El árbol de la existencia..md",
     "Continentes/Luceria.md",
     "Organizaciones/El Imperio del Sol.md",
