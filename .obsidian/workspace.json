@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "25faa7732459ccb7",
+        "id": "6e9c9f34c179f6c0",
         "type": "tabs",
         "children": [
           {
-            "id": "4f4a1ab7310ddb75",
+            "id": "a91821d73413352c",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": ".obsidian/workspace.json",
-                "bFile": ".obsidian/workspace.json",
-                "aRef": ""
+                "file": "Paises/Rheys.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "diff",
-              "title": "Diff: workspace.json"
+              "icon": "lucide-file",
+              "title": "Rheys"
             }
           }
         ]
@@ -157,6 +157,60 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
+          },
+          {
+            "id": "e3ce54fdf1ff333c",
+            "type": "leaf",
+            "state": {
+              "type": "CALENDARIUM",
+              "state": {
+                "calendar": "ID_397aea2b5bfb",
+                "ephemeral": {
+                  "viewState": 1,
+                  "displaying": {
+                    "year": 2025,
+                    "month": 10,
+                    "day": 2
+                  },
+                  "displayDayNumber": false,
+                  "displaySeasonColors": true,
+                  "interpolateColors": true,
+                  "displayMoons": true,
+                  "displayWeather": true,
+                  "location": ""
+                },
+                "id": "ID_cae879695a78"
+              },
+              "icon": "CALENDARIUM",
+              "title": "Calendarium"
+            }
+          },
+          {
+            "id": "451e1ef29ddd7eab",
+            "type": "leaf",
+            "state": {
+              "type": "CALENDARIUM",
+              "state": {
+                "calendar": "ID_397aea2b5bfb",
+                "ephemeral": {
+                  "viewState": 1,
+                  "displaying": {
+                    "year": 2025,
+                    "month": 10,
+                    "day": 2
+                  },
+                  "displayDayNumber": false,
+                  "displaySeasonColors": true,
+                  "interpolateColors": true,
+                  "displayMoons": true,
+                  "displayWeather": true,
+                  "location": ""
+                },
+                "id": "ID_7bcb59484a4a"
+              },
+              "icon": "CALENDARIUM",
+              "title": "Calendarium"
+            }
           }
         ],
         "currentTab": 4
@@ -178,25 +232,27 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "4f4a1ab7310ddb75",
+  "active": "a91821d73413352c",
   "lastOpenFiles": [
     "Paises/Hesperia.md",
+    "Paises/Rheys.md",
+    "Conocimientos/Razas Antiguas/Los Velari.md",
+    "Conocimientos/Razas Antiguas/Los Eternos.md",
+    "Personajes/Pontifex - Iluminado Padre.md",
+    "Personajes/Guznak - El Astuto.md",
     "Partidas/El Resurgir del Leviatán.md",
+    "Conocimientos/El Vyramatra - El árbol de la existencia..md",
+    "Conocimientos/Hacedores y Devoradores.md",
     "2025-11-06.md",
     "Sin título.canvas",
     "Organizaciones/El Consorcio.md",
-    "Personajes/Guznak - El Astuto.md",
     "Bienvenido al Mundo de Ceria.md",
     "Historias/La Guerra de los Esclavos.md",
     "Partidas",
-    "Conocimientos/El Vyramatra - El árbol de la existencia..md",
     "Continentes/Luceria.md",
     "Organizaciones/El Imperio del Sol.md",
-    "Conocimientos/Hacedores y Devoradores.md",
     "Conocimientos/Los Hacedores.md",
-    "Conocimientos/Razas Antiguas/Los Velari.md",
     "Conocimientos/Razas Antiguas",
-    "Personajes/Pontifex - Iluminado Padre.md",
     "Historias",
     "Imagenes/papa-img.webp",
     "Imagenes/guznak-img.jpeg",
@@ -207,7 +263,6 @@
     "Organizaciones/El Consorcio",
     "Personajes",
     "Organizaciones/La Iglesia",
-    "Conocimientos/Razas Antiguas/Los Eternos.md",
     "Conocimientos",
     "Sin título.md",
     "2025-11-02.md",
