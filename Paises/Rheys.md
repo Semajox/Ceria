@@ -30,7 +30,7 @@ El territorio se organiza en **tres coronas menores**, cada una con su propia id
         
     - El paisaje está lleno de chimeneas, canales, puentes de hierro y barrios obreros apiñados junto a las antiguas murallas medievales.
     
-2. **Corona de la Vieja Corona**
+2. **Corona de la Vieja Rheys
     
     - Suroeste de Rheys, con colinas suaves, bosques y largas playas.
         
