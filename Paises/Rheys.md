@@ -2,9 +2,10 @@
 ### Introducción
 
 Rheys es el gran reino del este del continente, una potencia marítima y comercial inspirada en la Inglaterra medieval.  
+
 En su costa oriental, en torno a la nueva capital **Nueva Rheys**, ha comenzado una temprana **revolución industrial**: fábricas humeantes, talleres de máquinas arcanas y barrios obreros conviven con viejos castillos y catedrales.
 
-La antigua capital, **Rheys la Vieja**, yace al sur: una ciudad arrasada en una sola noche por demonios desatados en un ritual prohibido. Ahora es un lugar maldito y semiabandonado, guarida de piratas, forajidos y espíritus inquietos, que pesa como una sombra sobre todo el reino.
+La antigua capital, **Rheys la Vieja**, yace al Norte: una ciudad arrasada en una sola noche por demonios desatados en un ritual prohibido. Ahora es un lugar maldito y semiabandonado, guarida de piratas, forajidos y espíritus inquietos, que pesa como una sombra sobre todo el reino.
 
 
 ### Geografía y posición
@@ -18,9 +19,9 @@ Rheys ocupa toda la franja oriental del continente:
 - **Sur:** Parte frontera con [[Hesperia]] y se abre a los **Mares del Sur** y al **Océano de la Bruma** hacia el este.
 
 
-El territorio se organiza en **tres coronas menores**, cada una con su propia identidad:
+El territorio se organiza en **tres condados **, cada una con su propia identidad:
 
-1. **Corona de Nueva Rheys**
+1. **Condado de Nueva Rheys**
     
     - Costa oriental del reino.
         
@@ -30,11 +31,11 @@ El territorio se organiza en **tres coronas menores**, cada una con su propia id
         
     - El paisaje está lleno de chimeneas, canales, puentes de hierro y barrios obreros apiñados junto a las antiguas murallas medievales.
     
-2. **Corona de la Vieja Rheys
+2. **Condado de la Corona
     
-    - Suroeste de Rheys, con colinas suaves, bosques y largas playas.
+    - Oeste de Rheys, con colinas suaves, bosques y largas playas.
         
-    - Incluye las ruinas de **Rheys la Vieja**, la antigua capital demoníaca, ahora rodeada de marismas, neblina y leyendas.
+    - Incluye las ruinas de **Rheys la Vieja** hacia la costa, la antigua capital demoníaca, ahora rodeada de marismas, neblina y leyendas.
         
     - Sus puertos son refugio de corsarios y contrabandistas; sus pueblos, fuertemente amurallados, viven siempre atentos a las historias de espectros que salen de la ciudad muerta en noches sin luna.
     
@@ -62,7 +63,7 @@ Rheys es una **monarquía fuerte con instituciones parlamentarias**:
 
 El poder se reparte entre tres grandes bloques:
 
-- La **nobleza rural** de Brumor y la Vieja Corona, que defiende privilegios feudales y una vida ligada a la tierra.
+- La **nobleza rural** de Brumor y la Corona, que defiende privilegios feudales y una vida ligada a la tierra.
     
 - Los **mercaderes y propietarios industriales** de Nueva Rheys, que presionan por leyes favorables al comercio, a la marina y a las manufacturas.
     
